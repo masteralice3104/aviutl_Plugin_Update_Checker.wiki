@@ -1,6 +1,4 @@
 
-# setting.jsonの仕様
-
     {
         "ver":4,
         "end_aviutl":  true,
