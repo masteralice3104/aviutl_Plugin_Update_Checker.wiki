@@ -109,6 +109,8 @@
 # 廃止されたもの
 **"tags":"https://github.com/masteralice3104/aviutl_Plugin_Update_Checker/tags"**
 - json ver 4で廃止されました
+- "link"で代替しています
 
 **"releases":  "https://github.com/ePi5131/patch.aul/releases/latest"**
 - json ver 4で廃止されました
+- "link"で代替しています
