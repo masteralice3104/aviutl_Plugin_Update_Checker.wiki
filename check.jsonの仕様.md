@@ -1,4 +1,3 @@
-# check.jsonの仕様
 デフォルトのcheck.jsonを簡略化したものは以下のとおりです
 
     {
@@ -107,7 +106,7 @@
                   
 
 
-## 廃止されたもの
+# 廃止されたもの
 **"tags":"https://github.com/masteralice3104/aviutl_Plugin_Update_Checker/tags"**
 - json ver 4で廃止されました
 
